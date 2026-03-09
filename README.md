@@ -1,3 +1,57 @@
-{
-  "README.md": "# ASL Sign to Speech\n\n## Description\nASL Sign to Speech is a computer vision and machine learning based system that recognizes American Sign Language (ASL) hand gestures using a webcam and converts them into text and speech output. This project helps bridge the communication gap between deaf or mute individuals and others.\n\n## Features\n- Real-time ASL gesture recognition\n- Converts hand signs into text\n- Text-to-speech output\n- Webcam-based gesture detection\n- Easy-to-use interface\n\n## Technologies Used\n- Python\n- OpenCV\n- MediaPipe\n- NumPy\n- TensorFlow / Keras\n- pyttsx3 (Text-to-Speech)\n\n## Requirements\n- Python 3.8 or higher\n- Webcam\n- Minimum 8GB RAM recommended\n\n## Installation\nClone the repository:\n\n```\ngit clone https://github.com/thoshhhh/ASL-Sign-to-Speech.git\n```\n\nGo to project folder:\n\n```\ncd ASL-Sign-to-Speech\n```\n\nInstall dependencies:\n\n```\npip install -r requirements.txt\n```\n\n## Usage\nRun the main Python file:\n\n```\npython main.py\n```\n\nThen show ASL hand gestures in front of the webcam. The system will detect the gesture and convert it into text and speech.\n\n## Future Improvements\n- Support full sentence recognition\n- Improve gesture recognition accuracy\n- Deploy as a web application\n- Add mobile application support\n\n## Author\nThosh\n\nGitHub: https://github.com/thoshhhh\n"
-}
+# ASL Sign to Speech
+
+## Description
+ASL Sign to Speech is a computer vision and machine learning based system that recognizes American Sign Language (ASL) hand gestures using a webcam and converts them into text and speech output. This project helps bridge the communication gap between deaf or mute individuals and others.
+
+## Features
+- Real-time ASL gesture recognition
+- Converts hand signs into text
+- Text-to-speech output
+- Webcam-based gesture detection
+- Easy-to-use interface
+
+## Technologies Used
+- Python
+- OpenCV
+- MediaPipe
+- NumPy
+- TensorFlow / Keras
+- pyttsx3
+
+## Requirements
+- Python 3.8 or higher
+- Webcam
+- Minimum 8GB RAM recommended
+
+## Installation
+
+Clone the repository
+
+git clone https://github.com/thoshhhh/ASL-Sign-to-Speech.git
+
+Go to project folder
+
+cd ASL-Sign-to-Speech
+
+Install dependencies
+
+pip install -r requirements.txt
+
+## Usage
+
+Run the program
+
+python main.py
+
+Show ASL hand gestures in front of the webcam. The system will detect the gesture and convert it into text and speech.
+
+## Future Improvements
+- Full sentence recognition
+- Improve gesture recognition accuracy
+- Deploy as a web application
+- Add mobile application support
+
+## Author
+Thosh
+
+GitHub: https://github.com/thoshhhh
